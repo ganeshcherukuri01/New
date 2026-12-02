@@ -1,1 +1,1 @@
-"""Streamlit dashboard package for AI Classroom Attention & Behavior Analysis."""
+"""Unit and integration test suite for AI Classroom Attention & Behavior Analysis System."""
